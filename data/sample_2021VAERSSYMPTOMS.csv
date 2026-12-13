@@ -1,0 +1,51 @@
+VAERS_ID,SYMPTOM1,SYMPTOMVERSION1,SYMPTOM2,SYMPTOMVERSION2,SYMPTOM3,SYMPTOMVERSION3,SYMPTOM4,SYMPTOMVERSION4,SYMPTOM5,SYMPTOMVERSION5,ORDER
+109128,Pulmonary embolism,23.1,,,,,,,,,2
+151928,Ear discomfort,25.0,Ear pruritus,25.0,Laboratory test normal,25.0,Rash,25.0,Tinnitus,25.0,2
+151928,Ear discomfort,24.0,Ear pruritus,24.0,,,,,,,3
+151928,Feeling abnormal,23.1,Pruritus,23.1,Tinnitus,23.1,,,,,4
+228872,Acute kidney injury,24.0,Alanine aminotransferase increased,24.0,Amino acid level,24.0,Anaemia,24.0,Anaemia of chronic disease,24.0,4
+228872,Anti-interferon antibody negative,24.0,Aspartate aminotransferase increased,24.0,Asthenia,24.0,Autoantibody positive,24.0,Bilirubin conjugated increased,24.0,4
+228872,Blood bilirubin increased,24.0,Blood creatinine increased,24.0,Blood culture,24.0,Blood immunoglobulin M,24.0,Blood urea increased,24.0,4
+228872,CD8 lymphocytes,24.0,Cell death,24.0,Chemokine increased,24.0,Chest X-ray normal,24.0,Chills,24.0,4
+228872,Coagulopathy,24.0,Confusional state,24.0,Culture negative,24.0,Cytokine increased,24.0,Dehydration,24.0,4
+228872,Delirium,24.0,Dermal cyst,24.0,Diarrhoea,24.0,Disseminated intravascular coagulation,24.0,Dyspepsia,24.0,4
+228872,Flavivirus test positive,24.0,Gastroenteritis viral,24.0,Gastrointestinal disorder,24.0,Hepatic enzyme increased,24.0,Hepatitis,24.0,4
+228872,Hyperbilirubinaemia,24.0,Hypertension,24.0,Hypokalaemia,24.0,Hypotension,24.0,Immunology test,24.0,4
+228872,Intensive care,24.0,Investigation,24.0,Liver function test increased,24.0,Lung opacity,24.0,Lyme disease,24.0,4
+228872,Magnetic resonance imaging head normal,24.0,Mechanical ventilation,24.0,Monocyte count increased,24.0,Mononuclear cell count abnormal,24.0,Nausea,24.0,4
+228872,Neutrophil percentage increased,24.0,Parenteral nutrition,24.0,Petechiae,24.0,Platelet count decreased,24.0,Pollakiuria,24.0,4
+228872,Polymerase chain reaction,24.0,Pyrexia,24.0,Rash,24.0,Rash erythematous,24.0,Renal failure,24.0,4
+228872,Sepsis,24.0,Septic shock,24.0,Thrombocytopenia,24.0,Toxoplasma serology positive,24.0,Viraemia,24.0,4
+228872,Viral load abnormal,24.0,Viral test,24.0,Vomiting,24.0,Weil's disease,24.0,White blood cell count increased,24.0,4
+228872,Yellow fever vaccine-associated viscerotropic disease,24.0,,,,,,,,,4
+500788,Anxiety,24.0,Asthenia,24.0,Chest X-ray normal,24.0,Chills,24.0,Computerised tomogram normal,24.0,4
+500788,Cough,24.0,Dizziness,24.0,Dysphonia,24.0,Dyspnoea,24.0,Fatigue,24.0,4
+500788,Heart rate increased,24.0,Hyperhidrosis,24.0,Hypoacusis,24.0,Pyrexia,24.0,Retching,24.0,4
+500788,Rhinorrhoea,24.0,Sleep disorder,24.0,Speech disorder,24.0,Urticaria,24.0,Vision blurred,24.0,4
+500788,Vomiting,24.0,Wheezing,24.0,,,,,,,4
+669833,COVID-19,24.1,Death,24.1,SARS-CoV-2 test positive,24.1,,,,,2
+720923,Foetal exposure during pregnancy,24.0,Foetal hypokinesia,24.0,,,,,,,3
+723986,Blood albumin decreased,23.1,Blood creatinine normal,23.1,Condition aggravated,23.1,Glomerulonephritis minimal lesion,23.1,Laboratory test normal,23.1,2
+723986,Periorbital oedema,23.1,Protein urine present,23.1,Proteinuria,23.1,Urine abnormality,23.1,,,2
+760711,Anaphylactic reaction,24.0,Rash,24.0,Respiratory arrest,24.0,Swollen tongue,24.0,Throat tightness,24.0,2
+778146,Gait inability,23.1,Monoplegia,23.1,,,,,,,2
+783544,Abdominal pain,24.0,Back pain,24.0,Breast pain,24.0,Burning sensation,24.0,Chest pain,24.0,2
+783544,Full blood count,24.0,Radiculopathy,24.0,Red blood cell sedimentation rate normal,24.0,Sensitive skin,24.0,Tenderness,24.0,2
+783544,Vitamin B12 normal,24.0,West Nile virus test negative,24.0,,,,,,,2
+794234,Syncope,24.0,Vomiting,24.0,,,,,,,2
+797848,Chills,24.1,Cough,24.1,Decreased appetite,24.1,Dementia,24.1,Hypogammaglobulinaemia,24.1,2
+797848,Immunodeficiency,24.1,Thymectomy,24.1,Thymoma,24.1,,,,,2
+800361,Cardiac assistance device user,23.1,Cardiac monitoring abnormal,23.1,Syncope,23.1,,,,,3
+805633,Asthma,24.0,Blood test,24.0,Bursitis infective,24.0,Cellulitis,24.0,Gangrene,24.0,2
+805633,Infectious mononucleosis,24.0,Laboratory test,24.0,Sepsis,24.0,Skin abrasion,24.0,Surgery,24.0,2
+805633,Thrombocytopenia,24.0,,,,,,,,,2
+812995,Back pain,24.0,Fatigue,24.0,Herpes zoster,24.0,Neck pain,24.0,Oral candidiasis,24.0,3
+812995,Oral mucosal eruption,24.0,Pruritus,24.0,Rash,24.0,Tinnitus,24.0,Urticaria,24.0,3
+812995,Vaccination failure,24.0,,,,,,,,,3
+823682,Death,24.1,Herpes zoster,24.1,,,,,,,2
+829201,Cough,24.0,Intensive care,24.0,Mobility decreased,24.0,Near death experience,24.0,Nervous system disorder,24.0,2
+829201,Pain,24.0,Paralysis,24.0,Pneumonia,24.0,Seizure,24.0,Sepsis,24.0,2
+829730,Asthenia,24.0,Dehydration,24.0,Feeling hot,24.0,Pallor,24.0,Physical examination,24.0,2
+829730,White blood cell count increased,24.0,,,,,,,,,2
+831101,Cerebral infarction,24.0,Dysaesthesia,24.0,Intracranial aneurysm,24.0,Myelitis transverse,24.0,Paraparesis,24.0,2
+832467,Blindness unilateral,24.0,Blood alkaline phosphatase increased,24.0,Blood glucose increased,24.0,Headache,24.0,Lymphocyte count,24.0,2
