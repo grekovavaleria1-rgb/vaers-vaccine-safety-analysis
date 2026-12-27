@@ -1,4 +1,3 @@
-# vaers-vaccine-safety-analysis
 # 💉 Epidemiological Analysis of US VAERS Vaccine Safety Data (2021)
 
 ## 📌 Project Overview
